@@ -1,0 +1,161 @@
+body {
+    color: #52a0ff;
+}
+
+.smile__list {
+    max-width: 650px;
+    width: 100%;
+    margin: 0 auto 40px;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.smile__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.button-smile {
+    outline: none;
+    border: none;
+    background-color: transparent;
+
+    font-size: 30px;
+}
+
+.count {
+    font-weight: 500;
+    font-size: 26px;
+}
+
+.winner {
+    max-width: 200px;
+    height: 150px;
+    padding: 15px;
+    background-color: #54677f;
+    border-radius: 15px;
+    border: 2px solid #0000;
+    text-align: center;
+
+    font-style: normal;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 1.2;
+
+    display: grid;
+    gap: 20px;
+
+    margin: 0 auto;
+}
+
+/*.winner__box {*/
+/*    background: #fff8dc;*/
+/*    padding: 15px 25px;*/
+/*    border-radius: 12px;*/
+/*    display: inline-block;*/
+/*    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);*/
+/*}*/
+
+.winner__emoji {
+    font-size: 40px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* Анимация появления */
+@keyframes pop {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.animate-pop {
+    animation: pop 0.4s ease-out;
+}
+
+
+.button__container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 50px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    max-width: 140px;
+    width: 100%;
+    height: 50px;
+    outline: none;
+    border-radius: 15px;
+}
+
+.button__check-winner {
+    max-width: 150px;
+    width: 100%;
+    height: 50px;
+
+
+    background-color: #644caf;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.button__check-winner:hover {
+    background-color: #513aa2;
+    transform: scale(1.05);
+}
+
+.button__check-winner:active {
+    transform: scale(0.98);
+}
+
+.button__clear {
+    background-color: #f44336; /* мягкий красный */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.button__clear:hover {
+    background-color: #d32f2f;
+    transform: scale(1.03);
+}
+
+.button__clear:active {
+    transform: scale(0.96);
+}

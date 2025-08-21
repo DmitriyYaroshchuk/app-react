@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": "9c9223f9-44ab-402d-9407-2bccaf1da08b",
+      "text": "bobi-bobi",
+      "isEdited": false,
+      "isFulFilled": false
+    },
+    {
+      "id": "bf73e488-c8ea-40f0-acb2-659f8c42cb43",
+      "text": "tttet",
+      "isEdited": false,
+      "isFulFilled": false
+    }
+  ]
+}
